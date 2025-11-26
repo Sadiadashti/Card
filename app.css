@@ -1,0 +1,36 @@
+body{
+    background-image: url(sparkle.jfif);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 500px;
+}
+#cake{
+    width: 200px;
+    border-radius: 5%;
+}
+.container{
+     display: flex;
+     justify-content: center;
+     margin-top: 150px;
+}
+.wish{
+    background-color:oklch(81.559% 0.12954 331.139 / 0.881);
+    text-align: center;
+    height: 300px;
+    width: 700px;
+    border-radius: 3%;
+    padding: 50px;
+    margin-left: 15px;
+}
+h1{
+    font-family:Georgia, 'Times New Roman', Times, serif ;
+    color: blueviolet;
+    font-size: 50px;
+}
+p{
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif ;
+    font-weight: bold;
+}
+h3{
+    margin top: ;: 100px;
+}
